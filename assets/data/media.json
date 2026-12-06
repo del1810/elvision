@@ -1,0 +1,114 @@
+{
+  "articles": [
+    {
+      "id": "news-01",
+      "date": "May 2027 Edition",
+      "tag": "Official Announcement",
+      "icon": "zap",
+      "title": "ELVISION 2027 Announced for 14–16 May 2027 at Chennai Trade Centre",
+      "summary": "FAIR CONNECTS INDIA LLP unveils ELVISION 2027 as South India's dedicated B2B Electrical Industry & Technology Expo, co-located with five allied construction and infrastructure exhibitions."
+    },
+    {
+      "id": "news-02",
+      "date": "Industry Spotlight",
+      "tag": "Market Insights",
+      "icon": "trendingUp",
+      "title": "India's Electrical Equipment Sector Records 12.6% Growth Amid 54.6 GW Expansion",
+      "summary": "With 96% of new generation capacity coming from non-fossil sources and 152.26 GW installed utility capacity in the Southern Region, South India leads electrical infrastructure demand."
+    },
+    {
+      "id": "news-03",
+      "date": "Exhibitor Update",
+      "tag": "Stall Bookings Open",
+      "icon": "layers",
+      "title": "14 Dedicated Electrical & Power Technology Pavilions Open for Participation",
+      "summary": "From transformers, switchgear and LT/HT panels to industrial automation, solar energy storage and EV charging infrastructure, exhibitor enquiries are now open."
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-01",
+      "title": "Electrical Technology & Power Showcase",
+      "category": "Exhibition",
+      "image": "assets/images/hero-electrical.jpg",
+      "caption": "Next-generation power distribution, switchgear and electrical engineering innovation on display."
+    },
+    {
+      "id": "gal-02",
+      "title": "High-Voltage Transformers & Grid Substations",
+      "category": "Power Grid",
+      "image": "assets/images/power-generation-grid.jpg",
+      "caption": "Power generation, transmission lines and grid infrastructure powering industrial growth."
+    },
+    {
+      "id": "gal-03",
+      "title": "LT/HT Switchgear & Distribution Panels",
+      "category": "Switchgear",
+      "image": "assets/images/switchgear-control-panels.jpg",
+      "caption": "Circuit protection, busbars, distribution boards and precision control panels."
+    },
+    {
+      "id": "gal-04",
+      "title": "Copper Busbars & Power Control Cabinets",
+      "category": "Panels",
+      "image": "assets/images/electrical-panels-busbars.jpg",
+      "caption": "Engineered LT/HT power distribution cabinets, bus ducts and electrical control assemblies."
+    },
+    {
+      "id": "gal-05",
+      "title": "Industrial Automation, PLC & Electric Drives",
+      "category": "Automation",
+      "image": "assets/images/industrial-automation-motors.jpg",
+      "caption": "Smart factory motors, VFDs, SCADA instrumentation and Industry 4.0 electrical controls."
+    },
+    {
+      "id": "gal-06",
+      "title": "Solar Energy Storage & EV Fast Charging",
+      "category": "Clean Energy",
+      "image": "assets/images/renewable-solar-ev-charging.jpg",
+      "caption": "Renewable solar systems, utility battery storage and high-speed electric mobility infrastructure."
+    },
+    {
+      "id": "gal-07",
+      "title": "Armored Power Cables & Precision Testing",
+      "category": "Cables & Testing",
+      "image": "assets/images/wires-cables-testing.jpg",
+      "caption": "Industrial wires, cable management systems, diagnostic analysers and electrical testing instruments."
+    },
+    {
+      "id": "gal-08",
+      "title": "Enterprise UPS, Battery Banks & Backup Power",
+      "category": "Backup Power",
+      "image": "assets/images/ups-batteries-backup.jpg",
+      "caption": "Industrial online UPS racks, lithium-ion batteries and mission-critical power conditioning."
+    },
+    {
+      "id": "gal-09",
+      "title": "Smart Metering & Digital Grid Monitoring",
+      "category": "Smart Systems",
+      "image": "assets/images/smart-grid-metering.jpg",
+      "caption": "Intelligent energy meters, SCADA load monitoring and automated energy management."
+    },
+    {
+      "id": "gal-10",
+      "title": "Industrial & High-Bay LED Illumination",
+      "category": "Lighting",
+      "image": "assets/images/industrial-lighting-led.jpg",
+      "caption": "Energy-efficient factory, street, commercial and smart-controlled LED illumination."
+    },
+    {
+      "id": "gal-11",
+      "title": "Wire & Electrical Manufacturing Machinery",
+      "category": "Machinery",
+      "image": "assets/images/cable-manufacturing-machinery.jpg",
+      "caption": "Automated cable stranding, coil winding and electrical component production equipment."
+    },
+    {
+      "id": "gal-12",
+      "title": "Chennai Trade Centre Exhibition Venue",
+      "category": "Venue",
+      "image": "assets/images/chennai-trade-centre-hall.png",
+      "caption": "Premier international B2B trade exhibition complex in Nandambakkam, Chennai."
+    }
+  ]
+}

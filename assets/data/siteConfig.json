@@ -1,0 +1,35 @@
+{
+  "siteName": "ELVISION 2027",
+  "brandWordmark": "ELVISION",
+  "eventYear": "2027",
+  "eventName": "South India's Leading Electrical Industry & Technology Expo",
+  "tagline": "Connecting Electrical Industries. Powering Infrastructure. Enabling Innovation.",
+  "dateDisplay": "14 – 16 May 2027",
+  "dateUpper": "14 – 16 MAY 2027",
+  "durationDays": "3 Days",
+  "venue": "Chennai Trade Centre",
+  "venueShort": "Chennai Trade Centre, Chennai",
+  "venueFullAddress": "Chennai Trade Centre, Nandambakkam, Chennai – 600089, Tamil Nadu, India",
+  "organizer": "FAIR CONNECTS INDIA LLP",
+  "organizerShort": "FCI",
+  "organizerAddress": "12C/1, 3rd Cross Street, South Phase Industrial Estate, Guindy, Chennai – 600032, Tamil Nadu, India",
+  "workingHours": "Mon – Sat, 10:00 AM – 6:00 PM IST",
+  "phones": [
+    { "display": "+91 95000 70800", "href": "tel:+919500070800" }
+  ],
+  "email": "sales@elvisionexpo.in",
+  "emailHref": "mailto:sales@elvisionexpo.in",
+  "logos": {
+    "primary": "assets/images/elvision-logo.png",
+    "organizer": "assets/images/logos/fairconnects-logo.png"
+  },
+  "mapDirectionsUrl": "https://www.google.com/maps/search/?api=1&query=Chennai+Trade+Centre+Nandambakkam+Chennai",
+  "mapEmbedUrl": "https://www.google.com/maps?q=Chennai+Trade+Centre,+Nandambakkam,+Chennai,+Tamil+Nadu&output=embed",
+  "socials": [
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/" },
+    { "name": "Facebook", "icon": "facebook", "url": "https://www.facebook.com/" },
+    { "name": "Instagram", "icon": "instagram", "url": "https://www.instagram.com/" },
+    { "name": "YouTube", "icon": "youtube", "url": "https://www.youtube.com/" },
+    { "name": "X", "icon": "twitter", "url": "https://x.com/" }
+  ]
+}

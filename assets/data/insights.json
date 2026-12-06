@@ -1,0 +1,115 @@
+{
+  "industryIndicators": [
+    {
+      "id": "ind-01",
+      "value": 12.6,
+      "decimals": 1,
+      "suffix": "%",
+      "label": "Growth",
+      "title": "12.6% Growth",
+      "description": "Indian electrical equipment industry growth in FY 2025–26.",
+      "icon": "trendingUp"
+    },
+    {
+      "id": "ind-02",
+      "value": 54.6,
+      "decimals": 1,
+      "suffix": " GW",
+      "label": "Capacity Addition",
+      "title": "54.6 GW Capacity Addition",
+      "description": "Power generation capacity added during FY 2025–26 (54,597 MW).",
+      "icon": "zap"
+    },
+    {
+      "id": "ind-03",
+      "value": 96,
+      "decimals": 0,
+      "suffix": "%",
+      "label": "Non-Fossil Sources",
+      "title": "96% Non-Fossil Sources",
+      "description": "Share of non-fossil energy in new generation capacity added during FY 2025–26.",
+      "icon": "sun"
+    },
+    {
+      "id": "ind-04",
+      "value": 6.48,
+      "decimals": 2,
+      "suffix": " Lakh CKM",
+      "label": "Planned Grid Network",
+      "title": "6.48 Lakh CKM",
+      "description": "India's planned transmission network length by 2032, up from 5.09 lakh CKM in June 2026.",
+      "icon": "network"
+    }
+  ],
+  "southIndiaCities": [
+    "Chennai",
+    "Bengaluru",
+    "Hyderabad",
+    "Coimbatore",
+    "Kochi",
+    "Visakhapatnam",
+    "Mysuru",
+    "Vijayawada",
+    "Tiruchirappalli"
+  ],
+  "regionalHighlights": [
+    {
+      "id": "reg-01",
+      "value": "₹8.39 Lakh Cr",
+      "label": "Tamil Nadu Industry GSVA (2023–24)",
+      "detail": "Includes ₹4.63 lakh crore from manufacturing and ₹3.12 lakh crore from construction.",
+      "icon": "factory"
+    },
+    {
+      "id": "reg-02",
+      "value": "152.26 GW",
+      "label": "Southern Region Power Capacity",
+      "detail": "Installed power utility capacity reported by the Central Electricity Authority as of July 2026.",
+      "icon": "zap"
+    }
+  ],
+  "keyGrowthDrivers": [
+    {
+      "id": "gd-01",
+      "number": "01",
+      "icon": "building",
+      "title": "Construction & Infrastructure Electrification",
+      "description": "Rapid expansion of commercial complexes, highways, metro rail, airports, industrial parks and urban housing driving electrical demand."
+    },
+    {
+      "id": "gd-02",
+      "number": "02",
+      "icon": "cpu",
+      "title": "Industrial Expansion & Automation",
+      "description": "Manufacturing growth across automobiles, electronics, engineering, machinery and textiles accelerating adoption of automated electrical systems."
+    },
+    {
+      "id": "gd-03",
+      "number": "03",
+      "icon": "network",
+      "title": "Power Transmission & Distribution",
+      "description": "Grid modernisation, substation upgrades and national transmission network expansion scaling demand for transformers, cables and switchgear."
+    },
+    {
+      "id": "gd-04",
+      "number": "04",
+      "icon": "sun",
+      "title": "Renewable Energy & Storage",
+      "description": "Surging solar, wind and utility battery storage integration requiring advanced inverters, power conditioning and grid-interface hardware."
+    },
+    {
+      "id": "gd-05",
+      "number": "05",
+      "icon": "activity",
+      "title": "Smart Electrical Technologies",
+      "description": "Adoption of smart meters, intelligent power distribution, energy monitoring and automated energy-efficiency controls."
+    },
+    {
+      "id": "gd-06",
+      "number": "06",
+      "icon": "ev",
+      "title": "Electric Mobility",
+      "description": "Rapid rollout of commercial and public EV charging infrastructure, power electronics and electric mobility ecosystems."
+    }
+  ]
+}

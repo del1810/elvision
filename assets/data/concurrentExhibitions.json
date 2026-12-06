@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ce-buildiq",
+    "code": "BUILDIQ",
+    "fullName": "International Smart Building & Intelligent Infrastructure Expo",
+    "focus": "Smart homes, building automation (BMS/IBMS), intelligent lighting and connected technologies.",
+    "logo": "assets/images/logos/buildiq-logo.png",
+    "sector": "Smart Buildings & Automation",
+    "synergy": "Direct synergy with smart electrical controls, intelligent lighting, MEP consultants and system integrators."
+  },
+  {
+    "id": "ce-iconmat",
+    "code": "ICONMAT",
+    "fullName": "International Construction Materials Expo",
+    "focus": "Building materials, structural construction products and architectural solutions.",
+    "logo": "assets/images/logos/iconmat-logo.png",
+    "sector": "Construction Materials & Projects",
+    "synergy": "Brings real estate developers, builders, architects and project procurement heads sourcing building & electrical packages."
+  },
+  {
+    "id": "ce-iconmeq",
+    "code": "ICONMEQ",
+    "fullName": "International Construction Machineries & Equipment Expo",
+    "focus": "Construction machinery, heavy equipment and infrastructure engineering technologies.",
+    "logo": "assets/images/logos/iconmeq-logo.png",
+    "sector": "Heavy Construction & Machinery",
+    "synergy": "Connects EPC contractors, power project builders and civil infrastructure developers with electrical equipment suppliers."
+  },
+  {
+    "id": "ce-propaint",
+    "code": "PROPAINT",
+    "fullName": "International Paints & Coating Products Expo",
+    "focus": "Architectural paints, industrial coatings, finishes and surface protection solutions.",
+    "logo": "assets/images/logos/propaint-logo.png",
+    "sector": "Architectural & Industrial Coatings",
+    "synergy": "Attracts commercial project developers, facility managers and industrial plant heads."
+  },
+  {
+    "id": "ce-paintech",
+    "code": "PAINTECH",
+    "fullName": "International Paint & Coatings Technology Expo",
+    "focus": "Paint manufacturing technologies, raw materials, surface treatment and industrial coating systems.",
+    "logo": "assets/images/logos/paintech-logo.png",
+    "sector": "Coating & Manufacturing Technology",
+    "synergy": "Connects industrial manufacturing plant managers, engineering heads and automation buyers."
+  }
+]

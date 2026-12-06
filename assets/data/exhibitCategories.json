@@ -1,0 +1,268 @@
+[
+  {
+    "id": "cat-01",
+    "number": "01",
+    "slug": "power-generation-transmission-distribution",
+    "title": "Power Generation, Transmission & Distribution",
+    "shortTitle": "Power Generation & Grid",
+    "group": "Power Infrastructure",
+    "icon": "zap",
+    "description": "Power generation equipment, transformers, substations, transmission systems, distribution equipment and associated technologies.",
+    "image": "assets/images/power-generation-grid.jpg",
+    "solutions": [
+      "Power Generation Equipment",
+      "Power & Distribution Transformers",
+      "Substations & Grid Infrastructure",
+      "Transmission Systems",
+      "Distribution Equipment",
+      "Associated Power Technologies"
+    ]
+  },
+  {
+    "id": "cat-02",
+    "number": "02",
+    "slug": "switchgear-circuit-protection-safety",
+    "title": "Switchgear, Circuit Protection & Electrical Safety",
+    "shortTitle": "Switchgear & Safety",
+    "group": "Protection & Panels",
+    "icon": "shield",
+    "description": "Circuit breakers, MCBs, MCCBs, RCCBs, relays, fuses, isolators, protection devices and electrical safety equipment.",
+    "image": "assets/images/switchgear-control-panels.jpg",
+    "solutions": [
+      "Circuit Breakers (ACB, VCB)",
+      "MCBs, MCCBs & RCCBs",
+      "Protection Relays & Fuses",
+      "Isolators & Disconnectors",
+      "Surge & Earth Protection Devices",
+      "Electrical Safety Equipment"
+    ]
+  },
+  {
+    "id": "cat-03",
+    "number": "03",
+    "slug": "electrical-panels-distribution-systems",
+    "title": "Electrical Panels & Distribution Systems",
+    "shortTitle": "Electrical Panels",
+    "group": "Protection & Panels",
+    "icon": "sliders",
+    "description": "LT/HT panels, control panels, distribution boards, bus ducts, busbars, panel accessories and power management systems.",
+    "image": "assets/images/electrical-panels-busbars.jpg",
+    "solutions": [
+      "LT & HT Switchgear Panels",
+      "Industrial Control Panels (PCC / MCC)",
+      "Distribution Boards",
+      "Bus Ducts & Busbars",
+      "Panel Accessories & Enclosures",
+      "Power Management Systems"
+    ]
+  },
+  {
+    "id": "cat-04",
+    "number": "04",
+    "slug": "wires-cables-cable-management",
+    "title": "Wires, Cables & Cable Management",
+    "shortTitle": "Wires & Cables",
+    "group": "Wiring & Components",
+    "icon": "cable",
+    "description": "Power cables, control cables, industrial cables, flexible wires, cable trays, conduits, glands, connectors and accessories.",
+    "image": "assets/images/wires-cables-testing.jpg",
+    "solutions": [
+      "HT & LT Power Cables",
+      "Control & Instrumentation Cables",
+      "Industrial & Flexible Wires",
+      "Cable Trays & Conduits",
+      "Cable Glands & Lugs",
+      "Connectors & Cable Accessories"
+    ]
+  },
+  {
+    "id": "cat-05",
+    "number": "05",
+    "slug": "electrical-components-installation-products",
+    "title": "Electrical Components & Installation Products",
+    "shortTitle": "Components & Fittings",
+    "group": "Wiring & Components",
+    "icon": "plug",
+    "description": "Switches, sockets, connectors, terminals, enclosures, wiring accessories, electrical fittings and installation materials.",
+    "image": "assets/images/electrical-components-switches.jpg",
+    "solutions": [
+      "Modular Switches & Sockets",
+      "Industrial Connectors & Terminals",
+      "Junction Boxes & Enclosures",
+      "Wiring Accessories",
+      "Electrical Fittings",
+      "Installation & Earthing Materials"
+    ]
+  },
+  {
+    "id": "cat-06",
+    "number": "06",
+    "slug": "industrial-automation-control-systems",
+    "title": "Industrial Automation & Control Systems",
+    "shortTitle": "Industrial Automation",
+    "group": "Automation & Drives",
+    "icon": "cpu",
+    "description": "PLCs, SCADA, sensors, instrumentation, automation equipment, control devices and intelligent monitoring solutions.",
+    "image": "assets/images/industrial-automation-motors.jpg",
+    "solutions": [
+      "PLCs & PAC Controllers",
+      "SCADA & HMI Platforms",
+      "Industrial Sensors & Instrumentation",
+      "Process Automation Equipment",
+      "Control Devices & Actuators",
+      "Intelligent Monitoring Solutions"
+    ]
+  },
+  {
+    "id": "cat-07",
+    "number": "07",
+    "slug": "electric-motors-drives-power-electronics",
+    "title": "Electric Motors, Drives & Power Electronics",
+    "shortTitle": "Motors & Drives",
+    "group": "Automation & Drives",
+    "icon": "settings",
+    "description": "Industrial motors, servo motors, VFDs, motor starters, drives, converters, inverters and power electronic equipment.",
+    "image": "assets/images/industrial-automation-motors.jpg",
+    "solutions": [
+      "High-Efficiency Industrial Motors",
+      "Servo Motors & Motion Control",
+      "Variable Frequency Drives (VFDs)",
+      "Soft Starters & Motor Starters",
+      "Converters & Inverters",
+      "Power Electronic Equipment"
+    ]
+  },
+  {
+    "id": "cat-08",
+    "number": "08",
+    "slug": "lighting-illumination-technologies",
+    "title": "Lighting & Illumination Technologies",
+    "shortTitle": "Lighting Technologies",
+    "group": "Smart & Lighting",
+    "icon": "lightbulb",
+    "description": "LED lighting, industrial lighting, commercial lighting, street lighting, architectural lighting and intelligent lighting controls.",
+    "image": "assets/images/industrial-lighting-led.jpg",
+    "solutions": [
+      "Commercial & Industrial LED Lighting",
+      "High-Bay & Factory Illumination",
+      "Smart Street & Infrastructure Lighting",
+      "Architectural & Facade Lighting",
+      "Intelligent Lighting Controls",
+      "Drivers & Dimming Systems"
+    ]
+  },
+  {
+    "id": "cat-09",
+    "number": "09",
+    "slug": "renewable-energy-storage-solutions",
+    "title": "Renewable Energy & Energy Storage Solutions",
+    "shortTitle": "Renewable & Storage",
+    "group": "Clean Energy & EV",
+    "icon": "sun",
+    "description": "Solar electrical systems, inverters, batteries, energy storage, hybrid systems and power conditioning equipment.",
+    "image": "assets/images/renewable-solar-ev-charging.jpg",
+    "solutions": [
+      "Solar Electrical & BOS Systems",
+      "Grid-Tie & Hybrid Inverters",
+      "Utility & Industrial Battery Storage (BESS)",
+      "Hybrid Renewable Systems",
+      "Power Conditioning Equipment",
+      "Microgrid Integration Solutions"
+    ]
+  },
+  {
+    "id": "cat-10",
+    "number": "10",
+    "slug": "ups-batteries-backup-power",
+    "title": "UPS, Batteries & Backup Power Solutions",
+    "shortTitle": "UPS & Backup Power",
+    "group": "Power Infrastructure",
+    "icon": "battery",
+    "description": "UPS systems, industrial batteries, backup power equipment, voltage stabilisers, generators and power conditioning systems.",
+    "image": "assets/images/ups-batteries-backup.jpg",
+    "solutions": [
+      "Online & Modular UPS Systems",
+      "Industrial & Li-Ion Batteries",
+      "Backup Power Equipment",
+      "Servo Voltage Stabilisers",
+      "Power Generators & Synchronisation",
+      "Power Quality & Conditioning Systems"
+    ]
+  },
+  {
+    "id": "cat-11",
+    "number": "11",
+    "slug": "smart-electrical-energy-management",
+    "title": "Smart Electrical Systems & Energy Management",
+    "shortTitle": "Smart Energy Management",
+    "group": "Smart & Lighting",
+    "icon": "activity",
+    "description": "Smart meters, intelligent distribution systems, energy monitoring, building electrical controls and power management technologies.",
+    "image": "assets/images/smart-grid-metering.jpg",
+    "solutions": [
+      "Smart Meters & AMI Systems",
+      "Intelligent Distribution Systems",
+      "Real-Time Energy Monitoring",
+      "Building Electrical Controls",
+      "Load & Demand Management",
+      "Power Analytics Platforms"
+    ]
+  },
+  {
+    "id": "cat-12",
+    "number": "12",
+    "slug": "ev-charging-emerging-technologies",
+    "title": "EV Charging & Emerging Electrical Technologies",
+    "shortTitle": "EV Charging & Mobility",
+    "group": "Clean Energy & EV",
+    "icon": "ev",
+    "description": "EV charging stations, charging infrastructure, electrical mobility components and next-generation electrical solutions.",
+    "image": "assets/images/renewable-solar-ev-charging.jpg",
+    "solutions": [
+      "AC & DC Fast EV Charging Stations",
+      "Fleet & Commercial Charging Infrastructure",
+      "Electric Mobility Components",
+      "Smart Charging Management Software",
+      "Charging Connectors & Safety Gear",
+      "Next-Generation Electrical Solutions"
+    ]
+  },
+  {
+    "id": "cat-13",
+    "number": "13",
+    "slug": "testing-measurement-electrical-instruments",
+    "title": "Testing, Measurement & Electrical Instruments",
+    "shortTitle": "Testing & Instruments",
+    "group": "Testing & Machinery",
+    "icon": "gauge",
+    "description": "Electrical testing equipment, measuring instruments, diagnostic devices, calibration systems and monitoring equipment.",
+    "image": "assets/images/wires-cables-testing.jpg",
+    "solutions": [
+      "High-Voltage Electrical Testing Equipment",
+      "Digital Measuring Instruments",
+      "Thermal & Fault Diagnostic Devices",
+      "Precision Calibration Systems",
+      "Power Quality Analysers",
+      "Condition Monitoring Equipment"
+    ]
+  },
+  {
+    "id": "cat-14",
+    "number": "14",
+    "slug": "electrical-manufacturing-machinery-technologies",
+    "title": "Electrical Manufacturing Machinery & Technologies",
+    "shortTitle": "Manufacturing Machinery",
+    "group": "Testing & Machinery",
+    "icon": "factory",
+    "description": "Cable manufacturing machinery, electrical component production equipment, testing machinery, assembly systems and manufacturing technologies.",
+    "image": "assets/images/cable-manufacturing-machinery.jpg",
+    "solutions": [
+      "Wire & Cable Manufacturing Machinery",
+      "Electrical Component Production Equipment",
+      "Automated Testing Machinery",
+      "Coil Winding & Assembly Systems",
+      "Busbar & Panel Fabrication Machines",
+      "Smart Electrical Manufacturing Technologies"
+    ]
+  }
+]

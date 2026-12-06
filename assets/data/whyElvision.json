@@ -1,0 +1,115 @@
+{
+  "whyElvision": [
+    {
+      "id": "we-1",
+      "icon": "layers",
+      "title": "Comprehensive Industry Showcase",
+      "description": "Explore a wide spectrum of electrical products, equipment, components, technologies and solutions across multiple industry segments."
+    },
+    {
+      "id": "we-2",
+      "icon": "handshake",
+      "title": "Business Networking & Partnerships",
+      "description": "Connect with manufacturers, distributors, dealers, project consultants, contractors and institutional buyers."
+    },
+    {
+      "id": "we-3",
+      "icon": "sparkles",
+      "title": "Technology & Product Discovery",
+      "description": "Discover innovative products, advanced electrical systems, emerging technologies and next-generation solutions."
+    },
+    {
+      "id": "we-4",
+      "icon": "globe",
+      "title": "Market Expansion & Distribution",
+      "description": "Explore new territories, identify channel partners and develop stronger distribution and dealer networks."
+    },
+    {
+      "id": "we-5",
+      "icon": "briefcase",
+      "title": "Project & Procurement Opportunities",
+      "description": "Engage with professionals involved in industrial projects, commercial developments, infrastructure and power-sector procurement."
+    },
+    {
+      "id": "we-6",
+      "icon": "sun",
+      "title": "Emerging Industry Opportunities",
+      "description": "Explore growing business opportunities in renewable energy, energy storage, EV charging, smart systems and energy-efficient technologies."
+    }
+  ],
+  "whoShouldExhibit": [
+    { "id": "wse-01", "icon": "plug", "title": "Electrical Equipment & Component Manufacturers" },
+    { "id": "wse-02", "icon": "zap", "title": "Power Generation & Distribution Companies" },
+    { "id": "wse-03", "icon": "shield", "title": "Switchgear & Control Panel Manufacturers" },
+    { "id": "wse-04", "icon": "cable", "title": "Wires, Cables & Cable Accessories Manufacturers" },
+    { "id": "wse-05", "icon": "sliders", "title": "Electrical Installation Product Manufacturers" },
+    { "id": "wse-06", "icon": "cpu", "title": "Industrial Automation & Instrumentation Companies" },
+    { "id": "wse-07", "icon": "settings", "title": "Electric Motor, Drives & Power Electronics Manufacturers" },
+    { "id": "wse-08", "icon": "lightbulb", "title": "Lighting & Illumination Companies" },
+    { "id": "wse-09", "icon": "sun", "title": "Solar, Renewable Energy & Storage Solution Providers" },
+    { "id": "wse-10", "icon": "battery", "title": "UPS, Batteries & Backup Power Manufacturers" },
+    { "id": "wse-11", "icon": "activity", "title": "Smart Electrical & Energy Management Companies" },
+    { "id": "wse-12", "icon": "ev", "title": "EV Charging Equipment Manufacturers" },
+    { "id": "wse-13", "icon": "gauge", "title": "Electrical Testing & Measuring Equipment Suppliers" },
+    { "id": "wse-14", "icon": "factory", "title": "Electrical Machinery & Manufacturing Technology Providers" },
+    { "id": "wse-15", "icon": "globe", "title": "Importers, Exporters, Distributors & Solution Providers" }
+  ],
+  "whyExhibitPillars": [
+    {
+      "id": "wex-01",
+      "number": "01",
+      "icon": "users",
+      "title": "Reach a Targeted B2B Audience",
+      "description": "Connect with electrical engineers, consultants, contractors, EPC companies, developers, industrial buyers, procurement heads and key decision-makers."
+    },
+    {
+      "id": "wex-02",
+      "number": "02",
+      "icon": "sparkles",
+      "title": "Showcase Your Latest Products & Technologies",
+      "description": "Present advanced electrical equipment, power solutions, automation systems and innovative technologies through product displays, live demonstrations and technical interactions."
+    },
+    {
+      "id": "wex-03",
+      "number": "03",
+      "icon": "trendingUp",
+      "title": "Generate Business Enquiries & Leads",
+      "description": "Engage prospective customers, project owners, industrial buyers and business stakeholders to generate enquiries and develop new business opportunities."
+    },
+    {
+      "id": "wex-04",
+      "number": "04",
+      "icon": "globe",
+      "title": "Expand Distribution & Dealer Networks",
+      "description": "Connect with dealers, distributors, channel partners, electrical contractors and system integrators across Tamil Nadu and the wider South Indian market."
+    },
+    {
+      "id": "wex-05",
+      "number": "05",
+      "icon": "handshake",
+      "title": "Develop Project & Industry Partnerships",
+      "description": "Build valuable relationships with infrastructure developers, manufacturing companies, consultants, EPC contractors, utilities and project management professionals."
+    },
+    {
+      "id": "wex-06",
+      "number": "06",
+      "icon": "award",
+      "title": "Strengthen Brand Visibility & Market Presence",
+      "description": "Position your organisation among leading manufacturers, technology providers and solution specialists in the electrical, power and industrial technology sectors."
+    },
+    {
+      "id": "wex-07",
+      "number": "07",
+      "icon": "sun",
+      "title": "Explore Emerging Market Opportunities",
+      "description": "Discover business potential across construction, infrastructure, manufacturing, renewable energy, power distribution, industrial automation and electric mobility."
+    },
+    {
+      "id": "wex-08",
+      "number": "08",
+      "icon": "layers",
+      "title": "Benefit from a Wider Industry Audience",
+      "description": "Leverage the opportunity to connect with relevant buyers and professionals attending concurrent construction and infrastructure exhibitions."
+    }
+  ]
+}

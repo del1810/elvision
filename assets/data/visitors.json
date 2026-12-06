@@ -1,0 +1,153 @@
+{
+  "visitorProfiles": [
+    {
+      "id": "vp-01",
+      "number": "01",
+      "icon": "zap",
+      "title": "Electrical & Power Industry Professionals",
+      "description": "Electrical Engineers, Power Engineers, Utility Professionals, Electrical Consultants and Power Sector Decision-Makers."
+    },
+    {
+      "id": "vp-02",
+      "number": "02",
+      "icon": "building",
+      "title": "Infrastructure & Construction Companies",
+      "description": "Infrastructure Developers, Construction Companies, EPC Contractors, Project Owners, Project Directors and Procurement Teams."
+    },
+    {
+      "id": "vp-03",
+      "number": "03",
+      "icon": "factory",
+      "title": "Industrial & Manufacturing Organisations",
+      "description": "Plant Heads, Factory Managers, Engineering Heads, Maintenance Managers and Industrial Procurement Professionals."
+    },
+    {
+      "id": "vp-04",
+      "number": "04",
+      "icon": "sliders",
+      "title": "Electrical, MEP & Technical Consultants",
+      "description": "Electrical Consultants, MEP Engineers, Design Consultants, Project Consultants and Building Services Specialists."
+    },
+    {
+      "id": "vp-05",
+      "number": "05",
+      "icon": "plug",
+      "title": "Electrical Contractors & System Integrators",
+      "description": "Electrical Contractors, Installation Professionals, Panel Builders, Automation Specialists and Electrical System Integrators."
+    },
+    {
+      "id": "vp-06",
+      "number": "06",
+      "icon": "globe",
+      "title": "Dealers, Distributors & Channel Partners",
+      "description": "Electrical Dealers, Distributors, Wholesalers, Resellers, Retailers and Regional Channel Partners."
+    },
+    {
+      "id": "vp-07",
+      "number": "07",
+      "icon": "sun",
+      "title": "Renewable Energy & Energy Management Professionals",
+      "description": "Solar Developers, Renewable Energy Companies, Energy Auditors, Power Management Specialists and Energy Storage Professionals."
+    },
+    {
+      "id": "vp-08",
+      "number": "08",
+      "icon": "cpu",
+      "title": "Industrial Automation & Technology Professionals",
+      "description": "Automation Engineers, Instrumentation Specialists, Control System Integrators, Manufacturing Technology Professionals and Industry 4.0 Specialists."
+    },
+    {
+      "id": "vp-09",
+      "number": "09",
+      "icon": "shield",
+      "title": "Government & Utility Organisations",
+      "description": "Government Departments, Electricity Boards, Power Utilities, Public Sector Undertakings and Infrastructure Development Agencies."
+    },
+    {
+      "id": "vp-10",
+      "number": "10",
+      "icon": "home",
+      "title": "Real Estate & Building Development Professionals",
+      "description": "Real Estate Developers, Builders, Architects, Electrical Designers, Facility Managers and Building Infrastructure Professionals."
+    },
+    {
+      "id": "vp-11",
+      "number": "11",
+      "icon": "ev",
+      "title": "EV & Electric Mobility Industry Professionals",
+      "description": "EV Charging Infrastructure Developers, Charging Station Operators, Electric Mobility Companies and Battery Technology Professionals."
+    },
+    {
+      "id": "vp-12",
+      "number": "12",
+      "icon": "briefcase",
+      "title": "Electrical Equipment Manufacturers & Procurement Teams",
+      "description": "OEMs, Component Manufacturers, Purchase Managers, Sourcing Heads and Supply Chain Professionals seeking new products, technologies and business partnerships."
+    },
+    {
+      "id": "vp-13",
+      "number": "13",
+      "icon": "gauge",
+      "title": "Testing, Inspection & Certification Professionals",
+      "description": "Electrical Testing Laboratories, Quality Assurance Teams, Safety Consultants, Inspection Agencies and Certification Specialists."
+    }
+  ],
+  "keyReasonsToVisit": [
+    {
+      "id": "krv-01",
+      "number": "01",
+      "icon": "layers",
+      "title": "DISCOVER THE LATEST ELECTRICAL PRODUCTS",
+      "description": "Explore a comprehensive range of electrical equipment, components, power systems, installation products and industrial electrical solutions from leading manufacturers and suppliers."
+    },
+    {
+      "id": "krv-02",
+      "number": "02",
+      "icon": "cpu",
+      "title": "EXPLORE EMERGING TECHNOLOGIES",
+      "description": "Discover advancements in industrial automation, intelligent control systems, energy management, smart electrical solutions and next-generation power technologies."
+    },
+    {
+      "id": "krv-03",
+      "number": "03",
+      "icon": "handshake",
+      "title": "CONNECT WITH MANUFACTURERS & SUPPLIERS",
+      "description": "Meet electrical manufacturers, OEMs, distributors, dealers and technology providers to explore sourcing opportunities and establish valuable business relationships."
+    },
+    {
+      "id": "krv-04",
+      "number": "04",
+      "icon": "users",
+      "title": "BUILD STRATEGIC BUSINESS CONNECTIONS",
+      "description": "Interact with industry professionals, consultants, contractors, project owners and procurement decision-makers from across the electrical ecosystem."
+    },
+    {
+      "id": "krv-05",
+      "number": "05",
+      "icon": "sun",
+      "title": "EXPLORE RENEWABLE ENERGY & POWER SOLUTIONS",
+      "description": "Understand the evolving landscape of solar technologies, energy storage, UPS systems, battery solutions, EV charging and efficient power management."
+    },
+    {
+      "id": "krv-06",
+      "number": "06",
+      "icon": "factory",
+      "title": "IDENTIFY PRACTICAL INDUSTRIAL SOLUTIONS",
+      "description": "Evaluate products and technologies relevant to manufacturing facilities, commercial establishments, infrastructure projects and industrial applications."
+    },
+    {
+      "id": "krv-07",
+      "number": "07",
+      "icon": "trendingUp",
+      "title": "STAY UPDATED WITH INDUSTRY DEVELOPMENTS",
+      "description": "Gain exposure to changing product trends, technological developments, new applications and evolving requirements across electrical and power industries."
+    },
+    {
+      "id": "krv-08",
+      "number": "08",
+      "icon": "globe",
+      "title": "EXPAND YOUR BUSINESS & MARKET REACH",
+      "description": "Identify potential business partners, explore new product categories, discover distribution opportunities and strengthen your professional network."
+    }
+  ]
+}

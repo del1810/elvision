@@ -1,0 +1,60 @@
+/* ==========================================================================
+   ELVISION 2027 – Design Tokens & Icon-Based Electrical Theme
+   Colors Derived Strictly from the Official ELVISION Logo:
+   - Primary Brand Navy: #023675
+   - Deep Power Navy:    #041E42 / #06142B
+   - Electric Amber:     #FBA90C (Lightning Bolt)
+   - Warm Gold Hover:    #E09200
+   Typography: Electrow-Inspired Industrial Engineering Pairing (Rajdhani + Inter)
+   ========================================================================== */
+
+:root {
+  /* Brand Colors */
+  --color-primary: #023675;
+  --color-primary-mid: #094A99;
+  --color-primary-dark: #041E42;
+  --color-primary-deeper: #06142B;
+  --color-accent: #FBA90C;
+  --color-accent-hover: #E09200;
+  --color-accent-soft: rgba(251, 169, 12, 0.14);
+  --color-accent-border: rgba(251, 169, 12, 0.45);
+
+  /* Surfaces & Neutrals */
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #F2F5F9;
+  --color-surface-tint: #E8F0FA;
+  --color-border: #D8E2EE;
+  --color-border-strong: #BCCBDF;
+
+  /* Text Hierarchy */
+  --color-text: #0A1D37;
+  --color-text-secondary: #334863;
+  --color-text-muted: #566A82;
+  --color-text-inverse: #FFFFFF;
+  --color-text-inverse-muted: rgba(255, 255, 255, 0.8);
+
+  /* Industrial Electrical Typography (Electrow Style) */
+  --font-display: 'Rajdhani', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Sharp Industrial Geometry */
+  --header-topbar-height: 38px;
+  --header-nav-height: 70px;
+  --section-pad-y: clamp(4.2rem, 6.2vw, 5.75rem);
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  /* Elevation */
+  --shadow-xs: 0 3px 10px rgba(4, 30, 66, 0.06);
+  --shadow-sm: 0 8px 24px rgba(4, 30, 66, 0.09);
+  --shadow-md: 0 16px 40px rgba(4, 30, 66, 0.13);
+  --shadow-lg: 0 24px 56px rgba(4, 20, 46, 0.24);
+  --shadow-accent: 0 10px 24px rgba(251, 169, 12, 0.34);
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-standard);
+  --transition-base: 260ms var(--ease-standard);
+}

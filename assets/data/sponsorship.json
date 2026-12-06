@@ -1,0 +1,107 @@
+{
+  "tiers": [
+    {
+      "id": "sp-title",
+      "name": "Title & Presenting",
+      "badge": "Premier Tier",
+      "icon": "award",
+      "description": "Exclusive flagship positioning across all ELVISION 2027 touchpoints, main entrance arches, inauguration stage and regional marketing campaigns.",
+      "highlights": [
+        "Title or Presenting credit with official ELVISION 2027 branding",
+        "Prime island exhibition space at the main hall entrance",
+        "VIP inauguration & keynote stage prominence",
+        "Omnichannel digital, print and on-site branding dominance"
+      ]
+    },
+    {
+      "id": "sp-platinum",
+      "name": "Platinum Sponsorship",
+      "badge": "Executive Tier",
+      "icon": "sparkles",
+      "description": "High-impact executive visibility tailored for leading electrical, power distribution and industrial automation manufacturers.",
+      "highlights": [
+        "Premium exhibition booth in high-footfall power & technology zone",
+        "Prominent branding across registration & visitor badge zones",
+        "Dedicated live product demonstration & technical showcase slot",
+        "Priority B2B buyer & stakeholder introduction support"
+      ]
+    },
+    {
+      "id": "sp-gold",
+      "name": "Gold Sponsorship",
+      "badge": "Strategic Tier",
+      "icon": "zap",
+      "description": "Strategic multi-channel brand exposure designed for established switchgear, cable, panel, solar and motor brands.",
+      "highlights": [
+        "Preferred exhibition space location",
+        "Logo placement on official event signage & visitor guide",
+        "Inclusion in pre-event digital & trade media campaigns",
+        "Technical session participation opportunity"
+      ]
+    },
+    {
+      "id": "sp-silver",
+      "name": "Silver Sponsorship",
+      "badge": "Growth Tier",
+      "icon": "shield",
+      "description": "Targeted brand reinforcement for growing electrical companies expanding distribution networks across Tamil Nadu & South India.",
+      "highlights": [
+        "Co-branded visibility across key venue touchpoints",
+        "Digital directory & website sponsor recognition",
+        "On-site directional & pavilion branding inclusions",
+        "VIP networking pass allocation"
+      ]
+    },
+    {
+      "id": "sp-branding",
+      "name": "Branding Opportunities",
+      "badge": "Custom Inventory",
+      "icon": "layers",
+      "description": "High-visibility physical and digital branding formats across Chennai Trade Centre.",
+      "highlights": [
+        "Entrance arch and visitor registration branding",
+        "Lanyard, visitor badge and exhibition kit branding",
+        "Digital display and promotional media visibility",
+        "Custom aisle, pillar and hanging banner integrations"
+      ]
+    },
+    {
+      "id": "sp-demos",
+      "name": "Product Demonstrations",
+      "badge": "Live Experience",
+      "icon": "cpu",
+      "description": "Showcase live switchgear, automation, EV charging, solar storage and smart grid hardware directly to engineers and specifiers.",
+      "highlights": [
+        "Dedicated product launch & live demonstration zones",
+        "Technical presentations and knowledge sessions",
+        "Interactive hands-on engineering showcases",
+        "Direct technical Q&A with MEP & project consultants"
+      ]
+    },
+    {
+      "id": "sp-partnerships",
+      "name": "Industry Partnerships",
+      "badge": "Ecosystem Alliance",
+      "icon": "handshake",
+      "description": "Collaborative alliances for electrical trade associations, engineering councils, utility forums and trade publications.",
+      "highlights": [
+        "Visitor delegation & member networking opportunities",
+        "Industry association & institutional partnerships",
+        "Trade media & technical publication alliances",
+        "Co-hosted seminars and knowledge exchange sessions"
+      ]
+    }
+  ],
+  "officialOpportunitiesList": [
+    "Title and presenting sponsorship.",
+    "Platinum, Gold and Silver sponsorships.",
+    "Premium exhibition space.",
+    "Entrance and registration branding.",
+    "Main stage and conference branding.",
+    "Digital and promotional media visibility.",
+    "Product demonstration and launch opportunities.",
+    "Knowledge sessions and industry presentations.",
+    "Visitor engagement and networking opportunities.",
+    "Special branding and promotional integrations."
+  ]
+}
